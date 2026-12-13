@@ -24,11 +24,14 @@ export const translations = {
       text: "Ismerj meg közelebbről és fedezd fel a művészetem mögött rejlő történetet.",
       diplomaAlt: "A Westminster Egyetemen szerzett diploma",
       leftContent: `Szeretnél végre magabiztosan megszólalni angolul – valódi, élő nyelven?
+
 Révfalvi Péter vagyok, diplomás angol nyelvtanár, és abban segítek, hogy a nyelvtanulás ne kényszer, hanem valódi sikerélmény legyen. Legyen szó beszédfejlesztésről, sikeres nyelvvizsgáról vagy felnőttkori újrakezdésről, nálam személyre szabott támogatást kapsz.
 Miért érdemes az egyéni órákat választanod?
+
 Sok-sok évvel ezelőtt nyelvtanulóként én is megtapasztaltam az iskolai nyelvórák legnagyobb hátrányát: a túl nagy létszámú csoportokban és az eltérő tudásszintek mellett egyszerűen nem jut elég figyelem egy-egy diákra.
 A magánórákon ezzel szemben minden perc rólad szól. Egy magántanár sokkal többet tud segíteni, ráadásul jóval rövidebb idő alatt: 100%-os figyelmet kapsz, a saját tempódban haladhatsz, és pontosan arra fókuszálunk, amiben fejlődnöd kell.
-Több mint tankönyvi angol – londoni tapasztalattal
+Több mint tankönyvi angol – londoni tapasztalattal.
+
 Főiskolai tanulmányaimat a Pannon Egyetemen végeztem, ahol az amerikai és az angol kultúra és civilizáció különösen közel került hozzám. Ezt követően éveken keresztül az Egyesült Királyságban éltem, ahol anyanyelvi környezetben mélyítettem el a tudásomat.
 Miközben felfedeztem London lenyűgöző nevezetességeit, rengeteget beszélgettem a helyiekkel. Ezek a mindennapi találkozások adták meg azt a tudást, amit ma a diákjaimnak is átadok: a tankönyvi mondatok mellett a hétköznapi szófordulatok ismerete a kulcs ahhoz, hogy bárhol és bármikor bátran megszólalj.
 Kintlétem alatt a londoni székhelyű Westminster Egyetemen is tanultam – alább láthatod azt a mesterfoknak megfelelő diplomát, amelyet az intézmény állított ki számomra.
@@ -207,27 +210,27 @@ Töltsd ki az alábbi rövid űrlapot, és hamarosan felveszem veled a kapcsolat
       title: "About Me",
       text: "Get to know me better and explore the story behind my art.",
       diplomaAlt: "Diploma awarded by the University of Westminster",
-      leftContent: `Dear Language Learner,
+      leftContent: `
+Would you like to speak English with confidence – using real, everyday language?
 
-My name is Péter Révfalvi, and I am a qualified English teacher.
+I’m Péter Révfalvi, a qualified English teacher, and I’m here to help you turn language learning from a chore into a genuinely rewarding experience. Whether you want to improve your speaking skills, pass a language exam, or restart your English journey as an adult, I offer personalized support tailored to your goals.
+Why choose one-on-one lessons?
 
-You’ve come to the right place if you need help learning English. Many years ago, I was also looking for an opportunity and a mentor who could help me navigate the use of a foreign language. I studied English at school, but I never really received 100% attention. And as for dividing students into smaller groups—well, that was another issue altogether. There were simply too many of us, and our language skills varied greatly.
+Many years ago, as a language learner myself, I experienced the biggest drawback of traditional school classes: in overcrowded groups with vastly different skill levels, individual students simply don't get the attention they need.
+In my private lessons, every single minute is about you. A private tutor can help you achieve much more in far less time: you get 100% undivided attention, you can progress at your own pace, and we focus specifically on the areas where you need to grow.
+More than just textbook English – backed by years in London.
 
-I also attended language courses, where I felt much more comfortable and gained the confidence to speak English. We studied in small groups, which gave the teacher much more time to focus on me. It was truly motivating!
+I earned my bachelor's degree at the University of Pannonia, where I developed a deep interest in American and British culture and civilization. Following that, I lived in the United Kingdom for several years, immersing myself in an English-speaking environment to deepen my knowledge.
+While exploring London’s iconic landmarks, I spent countless hours talking with locals. Those everyday conversations gave me the exact insight I now pass on to my students: alongside textbook grammar, mastering everyday expressions and idioms is the true key to speaking fearlessly anytime, anywhere.
+During my time in the UK, I also studied at the University of Westminster in London – below, you can view the master's-level degree awarded to me by the institution.
 
-After that, I took private one-to-one lessons as well. I believe that was where I finally received the full attention I had always wanted as a language learner. I still remember Tom, an American teacher, who taught me many expressions that I still use and remember to this day.
-
-I completed my college studies at Pannon University. A number of subjects captured my interest, including American Culture and Civilization, British Culture and Civilization, and many others.
-
-Then came the United Kingdom. That was the real “deep end”! For several years, I had the opportunity to live in London, immersed in a native English-speaking environment and using English every day. It was an incredible experience and the highlight of my language-learning journey.
-
-During this time, I also studied at the University of Westminster in London. Below, you can see the master's-level qualification awarded by the university.
-
-Would you like to develop a competitive level of English proficiency?
-
-Would you like to receive 100% attention, encouragement, and plenty of support whenever you don’t understand something?
-
-Sign up for my in-person or online English lessons today!`,
+How can we get started?
+Are you an adult learner who wants to speak English without hesitation?
+Are you preparing for a language exam and looking for targeted guidance?
+Are you looking for in-person or online lessons with 100% attention and continuous encouragement?
+Take the first step risk-free! Sign up for a free trial lesson, where we can get to know each other, assess your current level, and discuss your goals.
+Fill out the short form below, and I will get in touch with you shortly!
+`,
       rightContent: `Dear Art Students, 
 
       Through my art, I want to depict a constantly changing world that is capable of mentally transporting people to places that mean memories and lived moments for them. In both my landscapes and my depictions of the human individual, there is a painterly brushstroke or pencil line that helps bring these lived moments to the surface. For me, the importance of colors is essential in my creations. Without them, our world would be like a well without water, i.e., empty. That is why I strive for colors, as primary protagonists, to be present and—last but not least—in harmony in my works. This driving force is what sits me down in front of the canvas or paper and helps me pick up a brush or pencil. My favorite mediums include charcoal, soft pastel, watercolor, and oil paint. 
@@ -398,17 +401,27 @@ Sign up for my in-person or online English lessons today!`,
       text: "Lernen Sie mich besser kennen und entdecken Sie die Geschichte hinter meiner Kunst.",
       diplomaAlt: "Diplom der University of Westminster",
       // IDE KERÜLT AZ "xxx" A BAL OLDALI KÁRTYÁHOZ:
-      leftContent: `Liebe Sprachlernende!
-Mein Name ist Péter Révfalvi, und ich bin ausgebildeter Englischlehrer.
-Hier bist du genau richtig, wenn du Unterstützung beim Englischlernen brauchst. Vor vielen Jahren war ich selbst auf der Suche nach einer Möglichkeit und der richtigen Person, die mir dabei hilft, mich in einer Fremdsprache zurechtzufinden. Ich habe zwar in der Schule gelernt, aber dort habe ich keine 100-prozentige Aufmerksamkeit bekommen. Ganz zu schweigen von der Gruppeneinteilung – wir waren einfach zu viele Schüler, und unser Wissensstand war völlig unterschiedlich.
-Später habe ich auch Sprachkurse besucht, wo ich mich schon viel wohler gefühlt und mich endlich getraut habe, Englisch zu sprechen. Wir haben in kleinen Gruppen gelernt, wodurch der Lehrer viel mehr Zeit hatte, auf mich einzugehen. Das war wirklich motivierend!
-Danach habe ich auch Einzelunterricht genommen. Ich denke, dass ich genau dort die volle Aufmerksamkeit erhalten habe, nach der ich mich als Sprachschüler immer gehakt hatte. Ich erinnere mich noch gut an Tom, der Amerikaner war. Er brachte mir eine Reihe von Redewendungen bei, an die ich mich bis heute erinnere.
-Mein Studium habe ich an der Pannon-Universität absolviert. Viele Fächer haben mein Interesse geweckt, wie zum Beispiel amerikanische Kultur und Zivilisation, englische Kultur und Zivilisation und viele weitere Kurse.
-Und dann kam das Vereinigte Königreich. Das war der echte Sprung ins kalte Wasser! Jahrelang hatte ich die Gelegenheit, in London, mitten im englischsprachigen Raum, zu leben und die Sprache täglich zu sprechen. Das war das absolute Highlight!
-Während dieser Zeit habe ich an der University of Westminster mit Sitz in London studiert. Unten seht ihr das Master-Diplom, das mir von der Universität ausgestellt wurde.
-Möchtest du dir wettbewerbsfähige Englischkenntnisse aneignen?
-Wünschst du dir 100-prozentige Aufmerksamkeit, Ermutigung und jede Menge Unterstützung, wenn du etwas nicht verstehst?
-Melde dich für meinen Präsenz- oder Online-Englischunterricht an!`,
+      leftContent: `Möchten Sie endlich selbstbewusst Englisch sprechen – in einer echten, lebendigen Sprache?
+
+      Ich bin Péter Révfalvi, diplomierter Englischlehrer, und ich helfe Ihnen dabei, dass das Sprachenlernen keine lästige Pflicht, sondern ein echtes Erfolgserlebnis wird. Ganz gleich, ob es um die Verbesserung Ihrer Sprechfertigkeit, eine erfolgreiche Sprachprüfung oder einen Wiedereinstieg als Erwachsener geht – bei mir erhalten Sie eine individuell auf Sie zugeschnittene Unterstützung.
+Warum lohnt es sich, Einzelunterricht zu wählen?
+
+Vor vielen Jahren habe ich als Sprachschüler selbst den größten Nachteil des schulischen Sprachunterrichts erlebt: In zu großen Gruppen und bei stark unterschiedlichen Vorkenntnissen bleibt einfach nicht genug Aufmerksamkeit für den Einzelnen.
+Im Einzelunterricht hingegen dreht sich jede Minute um Sie. Ein Privatlehrer kann Ihnen vielmehr helfen, und das in deutlich kürzerer Zeit: Sie erhalten 100 % ungeteilte Aufmerksamkeit, können in Ihrem eigenen Tempo vorankommen und wir konzentrieren uns genau auf die Bereiche, in denen Sie sich weiterentwickeln möchten.
+Mehr als nur Schulbuch-Englisch – mit Erfahrung aus London.
+
+Mein Studium absolvierte ich an der Pannonischen Universität, wo mir besonders die amerikanische und britische Kultur und Zivilisation ans Herz gewachsen sind. Danach lebte ich mehrere Jahre im Vereinigten Königreich, wo ich meine Sprachkenntnisse in einem muttersprachlichen Umfeld vertiefen konnte.
+Während ich die beeindruckenden Sehenswürdigkeiten Londons entdeckte, habe ich unzählige Gespräche mit Einheimischen geführt. Diese alltäglichen Begegnungen haben mir genau das Wissen vermittelt, das ich heute an meine Schüler weitergebe: Neben den Sätzen aus dem Lehrbuch ist die Kenntnis alltäglicher Redewendungen der Schlüssel dazu, überall und jederzeit mutig das Wort zu ergreifen.
+Während meines Auslandsaufenthalts studierte ich auch an der University of Westminster in London – unten können Sie das einem Master-Abschluss entsprechende Diplom einsehen, das mir von der Institution ausgestellt wurde.
+
+Wie können wir gemeinsam starten?
+Möchten Sie als erwachsener Sprachlerner endlich ohne Hemmungen Englisch sprechen?
+Bereiten Sie sich auf eine Sprachprüfung vor und benötigen gezielte Unterstützung?
+Suchen Sie Präsenz- oder Online-Unterricht mit 100 % Aufmerksamkeit und kontinuierlicher Ermutigung?
+Machen Sie den ersten Schritt völlig risikofrei! Melden Sie sich für eine kostenlose Probestunde an, in der wir uns kennenlernen, Ihr aktuelles Sprachniveau einschätzen und Ihre Ziele besprechen.
+Füllen Sie einfach das untenstehende kurze Formular aus, und ich werde mich in Kürze mit Ihnen in Verbindung setzen!
+
+`,
       rightContent: `Liebe Kunstschülerinnen und Kunstschüler!
 Mit meiner Kunst möchte ich eine sich ständig verändernde Welt darstellen, die in der Lage ist, Menschen in ihren Gedanken an Orte zu versetzen, die für sie Erinnerungen und erlebte Momente bedeuten. Sowohl in meinen Landschaften als auch in der Darstellung des menschlichen Individuums gibt es einen malerischen Pinselstrich oder eine Bleistiftlinie, die dabei helfen, diese erlebten Momente an die Oberfläche zu bringen. Für mich ist die Bedeutung der Farben in meinen Werken unerlässlich. Ohne sie wäre unsere Welt wie ein Brunnen ohne Wasser, das heißt leer. Deshalb strebe ich danach, dass die Farben als Hauptakteure präsent und nicht zuletzt in Harmonie in meinen Werken sind. Diese treibende Kraft ist es, die mich vor die Leinwand oder das Papier setzt und mir hilft, zum Pinsel oder Stift zu greifen. Zu meinen Lieblingsmedien gehören Kohle, Softpastell, Aquarell und Ölfarbe.`,
     },
