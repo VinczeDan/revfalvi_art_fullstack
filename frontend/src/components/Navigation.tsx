@@ -28,9 +28,9 @@ const Navigation = ({ activeSection, setActiveSection }: NavigationProps) => {
   ];
 
   const languages = [
-    { code: "hu", label: "HU" },
-    { code: "en", label: "EN" },
-    { code: "de", label: "DE" },
+    { code: "hu", flag: "🇭🇺", label: "Hungarian" },
+    { code: "en", flag: "🇬🇧", label: "English" },
+    { code: "de", flag: "🇩🇪", label: "German" },
   ] as const;
 
   const changeLanguage = (nextLanguage: (typeof languages)[number]["code"]) => {
@@ -100,9 +100,10 @@ const Navigation = ({ activeSection, setActiveSection }: NavigationProps) => {
               className="ml-3 flex items-center gap-1 rounded-lg border border-border p-1"
               role="group"
             >
-              {languages.map(({ code, label }) => (
+              {languages.map(({ code, flag, label }) => (
                 <button
                   key={code}
+                  aria-label={label}
                   aria-pressed={language === code}
                   className={`rounded-md px-2 py-1 text-xs font-semibold transition-colors ${
                     language === code
@@ -110,9 +111,10 @@ const Navigation = ({ activeSection, setActiveSection }: NavigationProps) => {
                       : "text-muted-foreground hover:bg-accent hover:text-accent-foreground"
                   }`}
                   onClick={() => changeLanguage(code)}
+                  title={label}
                   type="button"
                 >
-                  {label}
+                  {flag}
                 </button>
               ))}
             </div>
@@ -175,9 +177,10 @@ const Navigation = ({ activeSection, setActiveSection }: NavigationProps) => {
                   className="flex gap-2"
                   role="group"
                 >
-                  {languages.map(({ code, label }) => (
+                  {languages.map(({ code, flag, label }) => (
                     <button
                       key={code}
+                      aria-label={label}
                       aria-pressed={language === code}
                       className={`min-w-14 rounded-md border px-4 py-2 text-sm font-semibold transition-colors ${
                         language === code
@@ -185,9 +188,10 @@ const Navigation = ({ activeSection, setActiveSection }: NavigationProps) => {
                           : "border-border text-muted-foreground hover:bg-accent hover:text-accent-foreground"
                       }`}
                       onClick={() => changeLanguage(code)}
+                      title={label}
                       type="button"
                     >
-                      {label}
+                      {flag}
                     </button>
                   ))}
                 </div>

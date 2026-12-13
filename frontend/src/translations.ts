@@ -23,37 +23,23 @@ export const translations = {
       title: "Rólam",
       text: "Ismerj meg közelebbről és fedezd fel a művészetem mögött rejlő történetet.",
       diplomaAlt: "A Westminster Egyetemen szerzett diploma",
-      leftContent: `Kedves Nyelvtanuló!
+      leftContent: `Szeretnél végre magabiztosan megszólalni angolul – valódi, élő nyelven?
+Révfalvi Péter vagyok, diplomás angol nyelvtanár, és abban segítek, hogy a nyelvtanulás ne kényszer, hanem valódi sikerélmény legyen. Legyen szó beszédfejlesztésről, sikeres nyelvvizsgáról vagy felnőttkori újrakezdésről, nálam személyre szabott támogatást kapsz.
+Miért érdemes az egyéni órákat választanod?
+Sok-sok évvel ezelőtt nyelvtanulóként én is megtapasztaltam az iskolai nyelvórák legnagyobb hátrányát: a túl nagy létszámú csoportokban és az eltérő tudásszintek mellett egyszerűen nem jut elég figyelem egy-egy diákra.
+A magánórákon ezzel szemben minden perc rólad szól. Egy magántanár sokkal többet tud segíteni, ráadásul jóval rövidebb idő alatt: 100%-os figyelmet kapsz, a saját tempódban haladhatsz, és pontosan arra fókuszálunk, amiben fejlődnöd kell.
+Több mint tankönyvi angol – londoni tapasztalattal
+Főiskolai tanulmányaimat a Pannon Egyetemen végeztem, ahol az amerikai és az angol kultúra és civilizáció különösen közel került hozzám. Ezt követően éveken keresztül az Egyesült Királyságban éltem, ahol anyanyelvi környezetben mélyítettem el a tudásomat.
+Miközben felfedeztem London lenyűgöző nevezetességeit, rengeteget beszélgettem a helyiekkel. Ezek a mindennapi találkozások adták meg azt a tudást, amit ma a diákjaimnak is átadok: a tankönyvi mondatok mellett a hétköznapi szófordulatok ismerete a kulcs ahhoz, hogy bárhol és bármikor bátran megszólalj.
+Kintlétem alatt a londoni székhelyű Westminster Egyetemen is tanultam – alább láthatod azt a mesterfoknak megfelelő diplomát, amelyet az intézmény állított ki számomra.
 
-
-Révfalvi Péter vagyok, végzettségemet tekintve angol nyelvtanár.
-
-
-Jó helyen jársz, ha segítségre van szükséged az angol nyelv tanulásában. Sok-sok évvel ezelőtt, én is kerestem azt a lehetőséget, azt a személyt, aki segített eligazodni egy idegen nyelv használatában. Tanultam a suliban, de igazából nem kaptam 100%-os figyelmet. A csoportbontásról már ne is beszéljünk. Túl sokan voltunk, és tudásunk nagyon eltérő volt.
-
-
-Jártam tanfolyamra is, ahol már sokkal jobban éreztem magamat, és meg mertem szólalni angolul. Kiscsoportban tanultunk, a tanárnak sokkal több ideje volt rám figyelni. Igazán motiváló volt!
-
-
-Ezután vettem egyéni órákat is. Azt gondolom, hogy itt kaptam meg azt, az a teljes figyelmet, amire mindig is vágytam nyelvtanulóként. Emlékszem Tomra, aki amerikai volt. Ő tanított meg jó néhány kifejezésre, amire mai napig emlékszem.
-
-
-A főiskolai tanulmányaimat a Pannon Egyetemen töltöttem. Számos tantárgy felkeltette a figyelmet mint például, Amerikai kultúra és civilizáció, Angol kultúra és civilizáció, és még sok egyéb tantárgy is.
-
-
-Majd jött az Egyesült Királyság. Ez volt az igazi ,,mélyvíz”! Éveken keresztül volt lehetőségem Londonban, anyanyelvi területen élni és beszélni az angolt. Ez volt a csúcsok csúcsa! 
-
-
-Ez idő alatt tanultam a londoni székhelyű Westminster Egyetemen. Alább láthatjátok azt a mester foknak megfelelő diplomát, amit az egyetem állított ki.
-
-
-Szeretnél egy versenyképes angol nyelvtudást? 
-
-
-Szeretnél 100%-os figyelmet, biztatást, és sok-sok segítséget kapni, ha valamit nem értesz?
-
-
-Jelentkezz személyes vagy online angol óráimra! `,
+Hogyan kezdhetjük el a közös munkát?
+Felnőtt nyelvtanulóként szeretnél végre gátlások nélkül beszélni?
+Nyelvvizsgára készülsz, és célzott felkészítésre van szükséged?
+Személyes vagy online órákat keresel 100%-os figyelemmel és folyamatos biztatással?
+Tedd meg az első lépést kockázat nélkül! Jelentkezz egy ingyenes próbaórára, ahol megismerjük egymást, felmérjük a jelenlegi szintedet, és átbeszéljük a céljaidat.
+Töltsd ki az alábbi rövid űrlapot, és hamarosan felveszem veled a kapcsolatot!
+`,
       rightContent: `Kedves Művész Növendékek!
       
       Művészetemmel egy olyan folyamatosan változó világot szeretnék ábrázolni, amely képes embereket gondolatban olyan helyekre eljuttatni, amelyek emlékeket, megélt pillanatokat jelentenek számukra. Mind a tájképeimben, mind az emberi egyén ábrázolásában van egy olyan festészeti ecsetvonás vagy ceruzavonal, amely ezeket a megélt pillanatokat segítenek felszínre hozni. Számomra a színek fontossága elengedhetetlenek alkotásaimban. Nélkülük a világunk olyan lenne, mint egy kút, víz nélkül, vagyis üres. Ezért törekszem arra, hogy a színek, mint elsődleges szereplők, jelen legyenek, és nem utolsó sorban-harmóniában legyenek alkotásaimban. Ez a mozgatóerő az, ami leültet a vászon vagy papír elé, és segít ecsetet vagy ceruzát ragadni. Kedvenc médiumaim közé tartozik a szénceruza, a porpasztell, az akvarell, és az olajfesték. 
@@ -116,7 +102,8 @@ Jelentkezz személyes vagy online angol óráimra! `,
       successTitle: "Sikeres küldés!",
       successDescription: "Üzenetét megkaptuk, hamarosan válaszolunk.",
       errorTitle: "Hiba",
-      errorDescription: "Az üzenetet nem sikerült elküldeni. Kérjük, próbáld újra.",
+      errorDescription:
+        "Az üzenetet nem sikerült elküldeni. Kérjük, próbáld újra.",
       servicesTitle: "Művészeti szolgáltatások",
       servicesList:
         "• Házasságkötés ( pl. egy szép templomi pillanat megörökítése) \n• Babavárás ( Mi lehet ennél egy szebb pillanat, amikor egy pár babát vár. Ennek megörökítése akár egy őszi csendéletben is maradandó lehet)\n• Páros tánc ( Sok festmény és rajz készült már táncoló párokról. Lehet, hogy ti is szeretnétek egy szép rajzot vagy festményt erről? )\n• Hangszeres portré ( Nincs annál szebb, amikor gyermekünk vagy netán rokonunk vagy ismerősünk megszólaltat egy hangszert. Ennek megörökítése jól mutathat a falon) \n• Egyedi portré készitése ",
@@ -171,16 +158,21 @@ Jelentkezz személyes vagy online angol óráimra! `,
         personality: "Segítőkész, vicces, megértő, figyelmes, együttérző.",
         goal: "Kitűzött célom, hogy jobban és bátrabban beszéljek angolul. Sikeres nyelvvizsgákat tudjak tenni, amik teljesítése elengedhetetlen a továbbtanulásomhoz.",
         progress: "Igen, úgy érzem mióta hozzád járok, nagyon sokat fejlődtem.",
-        improvement: "Beszédben elsősorban és szókincsben. Nyelvtani feladatokat is egyre jobban megértem és könnyebben oldom meg azokat.",
-        recommendation: "Megbízható vagy. Olyan tanár, akitől bátran tudok kérdezni, a kérdésekre érthető választ kapok. Valamint kellemes és megbízható környezetben tanulhatok nálad.",
+        improvement:
+          "Beszédben elsősorban és szókincsben. Nyelvtani feladatokat is egyre jobban megértem és könnyebben oldom meg azokat.",
+        recommendation:
+          "Megbízható vagy. Olyan tanár, akitől bátran tudok kérdezni, a kérdésekre érthető választ kapok. Valamint kellemes és megbízható környezetben tanulhatok nálad.",
       },
       petra: {
         name: "Petra",
         personality: "Segítőkész, megértő, nyitott, vicces, megbízható.",
         goal: "Kitűzött célom, hogy bátran és jobban beszéljek angolul. Amiben úgy érzem, nagy segítségemre vagy. Nemcsak a magas szintű nyelvtudásod miatt, hanem a biztató szavaid, őszinte érdeklődésed az elkészített feladatok átnézésében.",
-        progress: "Igen, úgy érzem nagyon sokat fejlődtem, amióta hozzád járok.",
-        improvement: "A nyelv magabiztosabb használatában, valamint a szókincs gyarapodásában.",
-        recommendation: "Az órák jó hangulatban telnek, mindig érzem az őszinte támogatásodat, biztató szavaid mindig nagy lendületet adnak, akkor is amikor úgy érzem, hogy elfáradtam és nehezebben értem meg az adott óra anyagát.",
+        progress:
+          "Igen, úgy érzem nagyon sokat fejlődtem, amióta hozzád járok.",
+        improvement:
+          "A nyelv magabiztosabb használatában, valamint a szókincs gyarapodásában.",
+        recommendation:
+          "Az órák jó hangulatban telnek, mindig érzem az őszinte támogatásodat, biztató szavaid mindig nagy lendületet adnak, akkor is amikor úgy érzem, hogy elfáradtam és nehezebben értem meg az adott óra anyagát.",
       },
     },
     notFound: {
@@ -350,19 +342,27 @@ Sign up for my in-person or online English lessons today!`,
       whyRecommend: "Why would you recommend me?",
       anna: {
         name: "Anna",
-        personality: "Helpful, funny, understanding, attentive, and empathetic.",
+        personality:
+          "Helpful, funny, understanding, attentive, and empathetic.",
         goal: "My goal is to speak English better and with more confidence, and to pass the language exams I need for further studies.",
-        progress: "Yes, I feel I have made a lot of progress since I started taking lessons with you.",
-        improvement: "Especially in speaking and vocabulary. I also understand grammar exercises better and can complete them more easily.",
-        recommendation: "You are reliable and a teacher I can ask questions without hesitation. I get clear answers, and I can learn in a pleasant, trustworthy environment.",
+        progress:
+          "Yes, I feel I have made a lot of progress since I started taking lessons with you.",
+        improvement:
+          "Especially in speaking and vocabulary. I also understand grammar exercises better and can complete them more easily.",
+        recommendation:
+          "You are reliable and a teacher I can ask questions without hesitation. I get clear answers, and I can learn in a pleasant, trustworthy environment.",
       },
       petra: {
         name: "Petra",
-        personality: "Helpful, understanding, open-minded, funny, and reliable.",
+        personality:
+          "Helpful, understanding, open-minded, funny, and reliable.",
         goal: "My goal is to speak English more confidently and fluently, and I feel you help me a lot. Not only through your excellent language skills, but also through your encouraging words and genuine interest when reviewing my work.",
-        progress: "Yes, I feel I have made a lot of progress since I started taking lessons with you.",
-        improvement: "Using the language with more confidence and expanding my vocabulary.",
-        recommendation: "The lessons are enjoyable, and I always feel your genuine support. Your encouraging words give me a boost, even when I feel tired or find the lesson material difficult to understand.",
+        progress:
+          "Yes, I feel I have made a lot of progress since I started taking lessons with you.",
+        improvement:
+          "Using the language with more confidence and expanding my vocabulary.",
+        recommendation:
+          "The lessons are enjoyable, and I always feel your genuine support. Your encouraging words give me a boost, even when I feel tired or find the lesson material difficult to understand.",
       },
     },
     notFound: {
@@ -465,7 +465,8 @@ Mit meiner Kunst möchte ich eine sich ständig verändernde Welt darstellen, di
       successTitle: "Erfolgreich gesendet!",
       successDescription: "Vielen Dank für Ihre Nachricht.",
       errorTitle: "Fehler",
-      errorDescription: "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+      errorDescription:
+        "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
       servicesTitle: "Künstlerische Dienstleistungen",
       servicesList: "• Porträts\n• Auftragsmalerei",
       emailTitle: "E-Mail",
@@ -509,25 +510,34 @@ Mit meiner Kunst möchte ich eine sich ständig verändernde Welt darstellen, di
     },
     testimonials: {
       title: "Erfahrungsberichte",
-      description: "Lesen Sie die Rückmeldungen und Erfolgsgeschichten meiner Schüler.",
+      description:
+        "Lesen Sie die Rückmeldungen und Erfolgsgeschichten meiner Schüler.",
       whyStudy: "Warum lernst du gerne hier?",
       progressHeading: "Fortschritte und Entwicklung",
       whyRecommend: "Warum würdest du mich weiterempfehlen?",
       anna: {
         name: "Anna",
-        personality: "Hilfsbereit, humorvoll, verständnisvoll, aufmerksam und einfühlsam.",
+        personality:
+          "Hilfsbereit, humorvoll, verständnisvoll, aufmerksam und einfühlsam.",
         goal: "Mein Ziel ist es, besser und selbstbewusster Englisch zu sprechen und Sprachprüfungen zu bestehen, die für meine weitere Ausbildung wichtig sind.",
-        progress: "Ja, ich habe das Gefühl, mich seit Beginn des Unterrichts bei dir sehr weiterentwickelt zu haben.",
-        improvement: "Vor allem beim Sprechen und im Wortschatz. Grammatikaufgaben verstehe ich immer besser und kann sie leichter lösen.",
-        recommendation: "Du bist zuverlässig und eine Lehrkraft, die ich jederzeit fragen kann. Ich bekomme verständliche Antworten und kann in einer angenehmen, vertrauensvollen Umgebung lernen.",
+        progress:
+          "Ja, ich habe das Gefühl, mich seit Beginn des Unterrichts bei dir sehr weiterentwickelt zu haben.",
+        improvement:
+          "Vor allem beim Sprechen und im Wortschatz. Grammatikaufgaben verstehe ich immer besser und kann sie leichter lösen.",
+        recommendation:
+          "Du bist zuverlässig und eine Lehrkraft, die ich jederzeit fragen kann. Ich bekomme verständliche Antworten und kann in einer angenehmen, vertrauensvollen Umgebung lernen.",
       },
       petra: {
         name: "Petra",
-        personality: "Hilfsbereit, verständnisvoll, offen, humorvoll und zuverlässig.",
+        personality:
+          "Hilfsbereit, verständnisvoll, offen, humorvoll und zuverlässig.",
         goal: "Mein Ziel ist es, selbstbewusster und besser Englisch zu sprechen, wobei du mich sehr unterstützt. Nicht nur durch deine hervorragenden Sprachkenntnisse, sondern auch durch deine ermutigenden Worte und dein echtes Interesse beim Durchsehen meiner Aufgaben.",
-        progress: "Ja, ich habe das Gefühl, mich seit Beginn des Unterrichts bei dir sehr weiterentwickelt zu haben.",
-        improvement: "Im selbstbewussteren Umgang mit der Sprache und beim Ausbau meines Wortschatzes.",
-        recommendation: "Der Unterricht macht Spaß und ich spüre stets deine ehrliche Unterstützung. Deine ermutigenden Worte geben mir neuen Schwung, auch wenn ich müde bin oder den Unterrichtsstoff einmal schwerer verstehe.",
+        progress:
+          "Ja, ich habe das Gefühl, mich seit Beginn des Unterrichts bei dir sehr weiterentwickelt zu haben.",
+        improvement:
+          "Im selbstbewussteren Umgang mit der Sprache und beim Ausbau meines Wortschatzes.",
+        recommendation:
+          "Der Unterricht macht Spaß und ich spüre stets deine ehrliche Unterstützung. Deine ermutigenden Worte geben mir neuen Schwung, auch wenn ich müde bin oder den Unterrichtsstoff einmal schwerer verstehe.",
       },
     },
     notFound: {
