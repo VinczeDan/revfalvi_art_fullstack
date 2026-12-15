@@ -33,6 +33,12 @@ const AboutMe = () => {
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             {t("about.text")}
           </p>
+          <img
+            src="/revfalvi_peter.jpg"
+            alt="Révfalvi Péter"
+            loading="lazy"
+            className="mx-auto mt-8 w-full max-w-sm rounded-xl object-cover shadow-medium"
+          />
         </div>
 
         {/* Kétkártyás elrendezés */}
