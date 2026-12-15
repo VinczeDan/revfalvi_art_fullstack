@@ -12,6 +12,8 @@ const AboutMe = () => {
   const header = useScrollReveal({ threshold: 0.2 });
   const leftCard = useScrollReveal({ threshold: 0.15 });
   const rightCard = useScrollReveal({ threshold: 0.15 });
+  const leftContent = t("about.leftContent").trim();
+  const [leftIntro, ...leftContentRemainder] = leftContent.split(/\n\s*\n/);
 
   return (
     <section id="about" className="py-20 px-4 bg-gradient-soft">
@@ -45,7 +47,7 @@ const AboutMe = () => {
             <Card className="border-0 shadow-soft h-full bg-card/50 backdrop-blur-sm">
               <CardContent className="pt-8">
                 <p className="text-muted-foreground whitespace-pre-line leading-relaxed">
-                  {t("about.leftContent")}
+                  {leftIntro}
                 </p>
                 <img
                   src="/revfalvi_peter.jpg"
@@ -53,6 +55,9 @@ const AboutMe = () => {
                   loading="lazy"
                   className="mx-auto mt-6 w-full max-w-sm rounded-xl object-cover shadow-medium"
                 />
+                <p className="mt-6 text-muted-foreground whitespace-pre-line leading-relaxed">
+                  {leftContentRemainder.join("\n\n")}
+                </p>
               </CardContent>
             </Card>
           </div>
