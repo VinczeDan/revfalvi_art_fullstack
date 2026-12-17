@@ -6,6 +6,15 @@ import { useScrollReveal } from "@/hooks/useScrollReveal";
 // Importáld a képet (ügyelj a helyes elérési útra a projektedben)
 import diploma from "../assets/angliai_diploma.jpeg";
 
+const renderFormattedText = (content: string) =>
+  content.split(/(\*\*.+?\*\*)/g).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**") ? (
+      <strong key={index}>{part.slice(2, -2)}</strong>
+    ) : (
+      part
+    ),
+  );
+
 const AboutMe = () => {
   const { t } = useTranslation();
 
@@ -47,7 +56,7 @@ const AboutMe = () => {
             <Card className="border-0 shadow-soft h-full bg-card/50 backdrop-blur-sm">
               <CardContent className="pt-8">
                 <p className="text-muted-foreground whitespace-pre-line leading-relaxed">
-                  {leftIntro}
+                  {renderFormattedText(leftIntro)}
                 </p>
                 <img
                   src="/revfalvi_peter.jpg"
@@ -56,7 +65,7 @@ const AboutMe = () => {
                   className="mx-auto mt-6 w-full max-w-sm rounded-xl object-cover shadow-medium"
                 />
                 <p className="mt-6 text-muted-foreground whitespace-pre-line leading-relaxed">
-                  {leftContentRemainder.join("\n\n")}
+                  {renderFormattedText(leftContentRemainder.join("\n\n"))}
                 </p>
               </CardContent>
             </Card>

@@ -25,22 +25,22 @@ export const translations = {
       diplomaAlt: "A Westminster Egyetemen szerzett diploma",
       leftContent: `Szeretnél végre magabiztosan megszólalni angolul – valódi, élő nyelven?
 
-Révfalvi Péter vagyok, diplomás angol nyelvtanár, és abban segítek, hogy a nyelvtanulás ne kényszer, hanem valódi sikerélmény legyen. Legyen szó beszédfejlesztésről, sikeres nyelvvizsgáról vagy felnőttkori újrakezdésről, nálam személyre szabott támogatást kapsz.
-Miért érdemes az egyéni órákat választanod?
+**Révfalvi Péter vagyok, diplomás angol nyelvtanár**, és abban segítek, hogy a nyelvtanulás ne kényszer, hanem valódi sikerélmény legyen. Legyen szó **beszédfejlesztésről**, sikeres **nyelvvizsgáról** vagy **felnőttkori újrakezdésről**, nálam személyre szabott támogatást kapsz.
+**Miért érdemes az egyéni órákat választanod?**
 
 Sok-sok évvel ezelőtt nyelvtanulóként én is megtapasztaltam az iskolai nyelvórák legnagyobb hátrányát: a túl nagy létszámú csoportokban és az eltérő tudásszintek mellett egyszerűen nem jut elég figyelem egy-egy diákra.
-A magánórákon ezzel szemben minden perc rólad szól. Egy magántanár sokkal többet tud segíteni, ráadásul jóval rövidebb idő alatt: 100%-os figyelmet kapsz, a saját tempódban haladhatsz, és pontosan arra fókuszálunk, amiben fejlődnöd kell.
-Több mint tankönyvi angol – londoni tapasztalattal.
+A magánórákon ezzel szemben **minden perc rólad szól**. Egy magántanár sokkal többet tud segíteni, ráadásul jóval rövidebb idő alatt: **100%-os figyelmet kapsz**, a saját tempódban haladhatsz, és pontosan arra fókuszálunk, amiben fejlődnöd kell.
+**Több mint tankönyvi angol – londoni tapasztalattal.**
 
-Főiskolai tanulmányaimat a Pannon Egyetemen végeztem, ahol az amerikai és az angol kultúra és civilizáció különösen közel került hozzám. Ezt követően éveken keresztül az Egyesült Királyságban éltem, ahol anyanyelvi környezetben mélyítettem el a tudásomat.
-Miközben felfedeztem London lenyűgöző nevezetességeit, rengeteget beszélgettem a helyiekkel. Ezek a mindennapi találkozások adták meg azt a tudást, amit ma a diákjaimnak is átadok: a tankönyvi mondatok mellett a hétköznapi szófordulatok ismerete a kulcs ahhoz, hogy bárhol és bármikor bátran megszólalj.
-Kintlétem alatt a londoni székhelyű Westminster Egyetemen is tanultam – alább láthatod azt a mesterfoknak megfelelő diplomát, amelyet az intézmény állított ki számomra.
+Főiskolai tanulmányaimat a **Pannon Egyetemen** végeztem, ahol az amerikai és az angol kultúra és civilizáció különösen közel került hozzám. Ezt követően éveken keresztül az **Egyesült Királyságban** éltem, ahol anyanyelvi környezetben mélyítettem el a tudásomat.
+Miközben felfedeztem London lenyűgöző nevezetességeit, rengeteget beszélgettem a helyiekkel. Ezek a mindennapi találkozások adták meg azt a tudást, amit ma a diákjaimnak is átadok: a tankönyvi mondatok mellett a **hétköznapi szófordulatok** ismerete a kulcs ahhoz, hogy bárhol és bármikor bátran megszólalj.
+Kintlétem alatt a londoni székhelyű **Westminster Egyetemen** is tanultam – alább láthatod azt a mesterfoknak megfelelő diplomát, amelyet az intézmény állított ki számomra.
 
-Hogyan kezdhetjük el a közös munkát?
-Felnőtt nyelvtanulóként szeretnél végre gátlások nélkül beszélni?
-Nyelvvizsgára készülsz, és célzott felkészítésre van szükséged?
-Személyes vagy online órákat keresel 100%-os figyelemmel és folyamatos biztatással?
-Tedd meg az első lépést kockázat nélkül! Jelentkezz egy ingyenes próbaórára, ahol megismerjük egymást, felmérjük a jelenlegi szintedet, és átbeszéljük a céljaidat.
+**Hogyan kezdhetjük el a közös munkát?**
+**Felnőtt nyelvtanulóként** szeretnél végre gátlások nélkül beszélni?
+**Nyelvvizsgára készülsz**, és célzott felkészítésre van szükséged?
+**Személyes vagy online** órákat keresel 100%-os figyelemmel és folyamatos biztatással?
+**Tedd meg az első lépést kockázat nélkül!** Jelentkezz egy **ingyenes próbaórára**, ahol megismerjük egymást, felmérjük a jelenlegi szintedet, és átbeszéljük a céljaidat.
 Töltsd ki az alábbi rövid űrlapot, és hamarosan felveszem veled a kapcsolatot!
 `,
       rightContent: `Kedves Művész Növendékek!
@@ -213,22 +213,22 @@ Töltsd ki az alábbi rövid űrlapot, és hamarosan felveszem veled a kapcsolat
       leftContent: `
 Would you like to speak English with confidence – using real, everyday language?
 
-I’m Péter Révfalvi, a qualified English teacher, and I’m here to help you turn language learning from a chore into a genuinely rewarding experience. Whether you want to improve your speaking skills, pass a language exam, or restart your English journey as an adult, I offer personalized support tailored to your goals.
-Why choose one-on-one lessons?
+**I’m Péter Révfalvi, a qualified English teacher**, and I’m here to help you turn language learning from a chore into a genuinely rewarding experience. Whether you want to **improve your speaking skills**, pass a **language exam**, or **restart your English journey as an adult**, I offer personalized support tailored to your goals.
+**Why choose one-on-one lessons?**
 
 Many years ago, as a language learner myself, I experienced the biggest drawback of traditional school classes: in overcrowded groups with vastly different skill levels, individual students simply don't get the attention they need.
-In my private lessons, every single minute is about you. A private tutor can help you achieve much more in far less time: you get 100% undivided attention, you can progress at your own pace, and we focus specifically on the areas where you need to grow.
-More than just textbook English – backed by years in London.
+In my private lessons, **every single minute is about you**. A private tutor can help you achieve much more in far less time: you get **100% undivided attention**, you can progress at your own pace, and we focus specifically on the areas where you need to grow.
+**More than just textbook English – backed by years in London.**
 
-I earned my bachelor's degree at the University of Pannonia, where I developed a deep interest in American and British culture and civilization. Following that, I lived in the United Kingdom for several years, immersing myself in an English-speaking environment to deepen my knowledge.
-While exploring London’s iconic landmarks, I spent countless hours talking with locals. Those everyday conversations gave me the exact insight I now pass on to my students: alongside textbook grammar, mastering everyday expressions and idioms is the true key to speaking fearlessly anytime, anywhere.
-During my time in the UK, I also studied at the University of Westminster in London – below, you can view the master's-level degree awarded to me by the institution.
+I earned my bachelor's degree at the **University of Pannonia**, where I developed a deep interest in American and British culture and civilization. Following that, I lived in the **United Kingdom** for several years, immersing myself in an English-speaking environment to deepen my knowledge.
+While exploring London’s iconic landmarks, I spent countless hours talking with locals. Those everyday conversations gave me the exact insight I now pass on to my students: alongside textbook grammar, mastering **everyday expressions and idioms** is the true key to speaking fearlessly anytime, anywhere.
+During my time in the UK, I also studied at the **University of Westminster** in London – below, you can view the master's-level degree awarded to me by the institution.
 
-How can we get started?
-Are you an adult learner who wants to speak English without hesitation?
-Are you preparing for a language exam and looking for targeted guidance?
-Are you looking for in-person or online lessons with 100% attention and continuous encouragement?
-Take the first step risk-free! Sign up for a free trial lesson, where we can get to know each other, assess your current level, and discuss your goals.
+**How can we get started?**
+Are you an **adult learner** who wants to speak English without hesitation?
+Are you **preparing for a language exam** and looking for targeted guidance?
+Are you looking for **in-person or online** lessons with 100% attention and continuous encouragement?
+**Take the first step risk-free!** Sign up for a free trial lesson, where we can get to know each other, assess your current level, and discuss your goals.
 Fill out the short form below, and I will get in touch with you shortly!
 `,
       rightContent: `Dear Art Students, 
@@ -403,22 +403,22 @@ Fill out the short form below, and I will get in touch with you shortly!
       // IDE KERÜLT AZ "xxx" A BAL OLDALI KÁRTYÁHOZ:
       leftContent: `Möchten Sie endlich selbstbewusst Englisch sprechen – in einer echten, lebendigen Sprache?
 
-      Ich bin Péter Révfalvi, diplomierter Englischlehrer, und ich helfe Ihnen dabei, dass das Sprachenlernen keine lästige Pflicht, sondern ein echtes Erfolgserlebnis wird. Ganz gleich, ob es um die Verbesserung Ihrer Sprechfertigkeit, eine erfolgreiche Sprachprüfung oder einen Wiedereinstieg als Erwachsener geht – bei mir erhalten Sie eine individuell auf Sie zugeschnittene Unterstützung.
-Warum lohnt es sich, Einzelunterricht zu wählen?
+      **Ich bin Péter Révfalvi, diplomierter Englischlehrer**, und ich helfe Ihnen dabei, dass das Sprachenlernen keine lästige Pflicht, sondern ein echtes Erfolgserlebnis wird. Ganz gleich, ob es um die **Verbesserung Ihrer Sprechfertigkeit**, eine erfolgreiche **Sprachprüfung** oder einen **Wiedereinstieg als Erwachsener** geht – bei mir erhalten Sie eine individuell auf Sie zugeschnittene Unterstützung.
+**Warum lohnt es sich, Einzelunterricht zu wählen?**
 
 Vor vielen Jahren habe ich als Sprachschüler selbst den größten Nachteil des schulischen Sprachunterrichts erlebt: In zu großen Gruppen und bei stark unterschiedlichen Vorkenntnissen bleibt einfach nicht genug Aufmerksamkeit für den Einzelnen.
-Im Einzelunterricht hingegen dreht sich jede Minute um Sie. Ein Privatlehrer kann Ihnen vielmehr helfen, und das in deutlich kürzerer Zeit: Sie erhalten 100 % ungeteilte Aufmerksamkeit, können in Ihrem eigenen Tempo vorankommen und wir konzentrieren uns genau auf die Bereiche, in denen Sie sich weiterentwickeln möchten.
-Mehr als nur Schulbuch-Englisch – mit Erfahrung aus London.
+Im Einzelunterricht hingegen **dreht sich jede Minute um Sie**. Ein Privatlehrer kann Ihnen vielmehr helfen, und das in deutlich kürzerer Zeit: Sie erhalten **100 % ungeteilte Aufmerksamkeit**, können in Ihrem eigenen Tempo vorankommen und wir konzentrieren uns genau auf die Bereiche, in denen Sie sich weiterentwickeln möchten.
+**Mehr als nur Schulbuch-Englisch – mit Erfahrung aus London.**
 
-Mein Studium absolvierte ich an der Pannonischen Universität, wo mir besonders die amerikanische und britische Kultur und Zivilisation ans Herz gewachsen sind. Danach lebte ich mehrere Jahre im Vereinigten Königreich, wo ich meine Sprachkenntnisse in einem muttersprachlichen Umfeld vertiefen konnte.
-Während ich die beeindruckenden Sehenswürdigkeiten Londons entdeckte, habe ich unzählige Gespräche mit Einheimischen geführt. Diese alltäglichen Begegnungen haben mir genau das Wissen vermittelt, das ich heute an meine Schüler weitergebe: Neben den Sätzen aus dem Lehrbuch ist die Kenntnis alltäglicher Redewendungen der Schlüssel dazu, überall und jederzeit mutig das Wort zu ergreifen.
-Während meines Auslandsaufenthalts studierte ich auch an der University of Westminster in London – unten können Sie das einem Master-Abschluss entsprechende Diplom einsehen, das mir von der Institution ausgestellt wurde.
+Mein Studium absolvierte ich an der **Pannonischen Universität**, wo mir besonders die amerikanische und britische Kultur und Zivilisation ans Herz gewachsen sind. Danach lebte ich mehrere Jahre im **Vereinigten Königreich**, wo ich meine Sprachkenntnisse in einem muttersprachlichen Umfeld vertiefen konnte.
+Während ich die beeindruckenden Sehenswürdigkeiten Londons entdeckte, habe ich unzählige Gespräche mit Einheimischen geführt. Diese alltäglichen Begegnungen haben mir genau das Wissen vermittelt, das ich heute an meine Schüler weitergebe: Neben den Sätzen aus dem Lehrbuch ist die **Kenntnis alltäglicher Redewendungen** der Schlüssel dazu, überall und jederzeit mutig das Wort zu ergreifen.
+Während meines Auslandsaufenthalts studierte ich auch an der **University of Westminster** in London – unten können Sie das einem Master-Abschluss entsprechende Diplom einsehen, das mir von der Institution ausgestellt wurde.
 
-Wie können wir gemeinsam starten?
-Möchten Sie als erwachsener Sprachlerner endlich ohne Hemmungen Englisch sprechen?
-Bereiten Sie sich auf eine Sprachprüfung vor und benötigen gezielte Unterstützung?
-Suchen Sie Präsenz- oder Online-Unterricht mit 100 % Aufmerksamkeit und kontinuierlicher Ermutigung?
-Machen Sie den ersten Schritt völlig risikofrei! Melden Sie sich für eine kostenlose Probestunde an, in der wir uns kennenlernen, Ihr aktuelles Sprachniveau einschätzen und Ihre Ziele besprechen.
+**Wie können wir gemeinsam starten?**
+Möchten Sie als **erwachsener Sprachlerner** endlich ohne Hemmungen Englisch sprechen?
+Bereiten Sie sich auf eine **Sprachprüfung** vor und benötigen gezielte Unterstützung?
+Suchen Sie **Präsenz- oder Online-Unterricht** mit 100 % Aufmerksamkeit und kontinuierlicher Ermutigung?
+**Machen Sie den ersten Schritt völlig risikofrei!** Melden Sie sich für eine kostenlose Probestunde an, in der wir uns kennenlernen, Ihr aktuelles Sprachniveau einschätzen und Ihre Ziele besprechen.
 Füllen Sie einfach das untenstehende kurze Formular aus, und ich werde mich in Kürze mit Ihnen in Verbindung setzen!
 
 `,
