@@ -9,7 +9,9 @@ import diploma from "../assets/angliai_diploma.jpeg";
 const renderFormattedText = (content: string) =>
   content.split(/(\*\*.+?\*\*)/g).map((part, index) =>
     part.startsWith("**") && part.endsWith("**") ? (
-      <strong key={index}>{part.slice(2, -2)}</strong>
+      <strong key={index} className="font-extrabold text-foreground">
+        {part.slice(2, -2)}
+      </strong>
     ) : (
       part
     ),
@@ -55,7 +57,7 @@ const AboutMe = () => {
           >
             <Card className="border-0 shadow-soft h-full bg-card/50 backdrop-blur-sm">
               <CardContent className="pt-8">
-                <p className="text-muted-foreground whitespace-pre-line leading-relaxed">
+                <p className="text-lg md:text-xl font-extrabold text-foreground whitespace-pre-line leading-relaxed">
                   {renderFormattedText(leftIntro)}
                 </p>
                 <img
