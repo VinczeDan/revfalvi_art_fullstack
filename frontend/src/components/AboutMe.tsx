@@ -25,6 +25,16 @@ const AboutMe = () => {
   const rightCard = useScrollReveal({ threshold: 0.15 });
   const leftContent = t("about.leftContent").trim();
   const [leftIntro, ...leftContentRemainder] = leftContent.split(/\n\s*\n/);
+  const rightContent = t("about.rightContent").trim();
+  const rightGreetingEnd = rightContent.indexOf("\n");
+  const rightGreeting =
+    rightGreetingEnd === -1
+      ? rightContent
+      : rightContent.slice(0, rightGreetingEnd).trim();
+  const rightContentRemainder =
+    rightGreetingEnd === -1
+      ? ""
+      : rightContent.slice(rightGreetingEnd).trim();
 
   return (
     <section id="about" className="py-20 px-4 bg-gradient-soft">
@@ -82,9 +92,14 @@ const AboutMe = () => {
               <CardContent className="pt-8">
                 {/* 2. KÉP BEILLESZTÉSE */}
 
-                <p className="text-muted-foreground whitespace-pre-line leading-relaxed">
-                  {t("about.rightContent")}
+                <p className="text-lg md:text-xl font-extrabold text-foreground whitespace-pre-line leading-relaxed">
+                  {rightGreeting}
                 </p>
+                {rightContentRemainder && (
+                  <p className="mt-6 text-muted-foreground whitespace-pre-line leading-relaxed">
+                    {rightContentRemainder}
+                  </p>
+                )}
                 <div className="mb-6 rounded-lg shadow-medium flex justify-center">
                   <img
                     src={diploma}
