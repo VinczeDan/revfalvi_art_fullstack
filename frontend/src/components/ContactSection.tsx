@@ -221,7 +221,7 @@ const ContactSection = () => {
                 {/* Közösségi Média Linkek */}
                 <div className="flex items-center space-x-4 pt-4">
                   <a
-                    href="https://www.facebook.com/revfalvi.peter" // ← Itt cserélheted ki Péter pontos linkjére
+                    href="https://www.facebook.com/profile.php?id=100088558595051" // ← Itt cserélheted ki Péter pontos linkjére
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-3 rounded-full bg-slate-50 text-[#1877F2]/70 hover:text-[#1877F2] hover:bg-[#1877F2]/10 transition-all duration-300 shadow-sm border border-slate-100"
